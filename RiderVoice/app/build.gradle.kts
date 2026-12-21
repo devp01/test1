@@ -15,8 +15,8 @@ android {
         versionCode = 1
         versionName = "0.1"
         // Your Cloud Run / Firebase Functions endpoint (HTTPS). Leave blank to run without a backend.
-        buildConfigField("String", "BACKEND_URL", "\"https://e232mkv6wj4kc5s5lqxtyltkxi0zhjus.lambda-url.us-east-1.on.aws/translate\"")
-        buildConfigField("String", "APP_TOKEN", "\"kq1fr2jlui9mhtop3xv6a8cy7g4s0ne5\"")
+        buildConfigField("String", "BACKEND_URL", "\"https://backend.lambda-url.us-east-1.on.aws/translate\"")
+        buildConfigField("String", "APP_TOKEN", "\"kq1fr2jluSOMETOKEN\"")
     }
 
     buildTypes {
