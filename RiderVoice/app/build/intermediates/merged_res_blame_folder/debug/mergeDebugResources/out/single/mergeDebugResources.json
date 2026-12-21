@@ -1,0 +1,94 @@
+[
+    {
+        "merged": "C:\\Users\\santo\\.gradle\\daemon\\9.6.0\\com.example.ridervoice.app-debug-45:\\drawable_ic_send.xml.flat",
+        "source": "C:\\Users\\santo\\.gradle\\daemon\\9.6.0\\com.example.ridervoice.app-main-47:\\drawable\\ic_send.xml"
+    },
+    {
+        "merged": "C:\\Users\\santo\\.gradle\\daemon\\9.6.0\\com.example.ridervoice.app-debug-45:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\santo\\.gradle\\daemon\\9.6.0\\com.example.ridervoice.app-main-47:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\santo\\.gradle\\daemon\\9.6.0\\com.example.ridervoice.app-debug-45:\\drawable_ic_replay.xml.flat",
+        "source": "C:\\Users\\santo\\.gradle\\daemon\\9.6.0\\com.example.ridervoice.app-main-47:\\drawable\\ic_replay.xml"
+    },
+    {
+        "merged": "C:\\Users\\santo\\.gradle\\daemon\\9.6.0\\com.example.ridervoice.app-debug-45:\\drawable_ic_message.xml.flat",
+        "source": "C:\\Users\\santo\\.gradle\\daemon\\9.6.0\\com.example.ridervoice.app-main-47:\\drawable\\ic_message.xml"
+    },
+    {
+        "merged": "C:\\Users\\santo\\.gradle\\daemon\\9.6.0\\com.example.ridervoice.app-debug-45:\\drawable_ic_pin.xml.flat",
+        "source": "C:\\Users\\santo\\.gradle\\daemon\\9.6.0\\com.example.ridervoice.app-main-47:\\drawable\\ic_pin.xml"
+    },
+    {
+        "merged": "C:\\Users\\santo\\.gradle\\daemon\\9.6.0\\com.example.ridervoice.app-debug-45:\\drawable_ic_globe.xml.flat",
+        "source": "C:\\Users\\santo\\.gradle\\daemon\\9.6.0\\com.example.ridervoice.app-main-47:\\drawable\\ic_globe.xml"
+    },
+    {
+        "merged": "C:\\Users\\santo\\.gradle\\daemon\\9.6.0\\com.example.ridervoice.app-debug-45:\\drawable_ic_launcher_monochrome.xml.flat",
+        "source": "C:\\Users\\santo\\.gradle\\daemon\\9.6.0\\com.example.ridervoice.app-main-47:\\drawable\\ic_launcher_monochrome.xml"
+    },
+    {
+        "merged": "C:\\Users\\santo\\.gradle\\daemon\\9.6.0\\com.example.ridervoice.app-debug-45:\\drawable_ic_open.xml.flat",
+        "source": "C:\\Users\\santo\\.gradle\\daemon\\9.6.0\\com.example.ridervoice.app-main-47:\\drawable\\ic_open.xml"
+    },
+    {
+        "merged": "C:\\Users\\santo\\.gradle\\daemon\\9.6.0\\com.example.ridervoice.app-debug-45:\\drawable_ic_navigate.xml.flat",
+        "source": "C:\\Users\\santo\\.gradle\\daemon\\9.6.0\\com.example.ridervoice.app-main-47:\\drawable\\ic_navigate.xml"
+    },
+    {
+        "merged": "C:\\Users\\santo\\.gradle\\daemon\\9.6.0\\com.example.ridervoice.app-debug-45:\\drawable_ic_copy.xml.flat",
+        "source": "C:\\Users\\santo\\.gradle\\daemon\\9.6.0\\com.example.ridervoice.app-main-47:\\drawable\\ic_copy.xml"
+    },
+    {
+        "merged": "C:\\Users\\santo\\.gradle\\daemon\\9.6.0\\com.example.ridervoice.app-debug-45:\\drawable_ic_warning.xml.flat",
+        "source": "C:\\Users\\santo\\.gradle\\daemon\\9.6.0\\com.example.ridervoice.app-main-47:\\drawable\\ic_warning.xml"
+    },
+    {
+        "merged": "C:\\Users\\santo\\.gradle\\daemon\\9.6.0\\com.example.ridervoice.app-debug-45:\\drawable_ic_image.xml.flat",
+        "source": "C:\\Users\\santo\\.gradle\\daemon\\9.6.0\\com.example.ridervoice.app-main-47:\\drawable\\ic_image.xml"
+    },
+    {
+        "merged": "C:\\Users\\santo\\.gradle\\daemon\\9.6.0\\com.example.ridervoice.app-debug-45:\\drawable_ic_mic.xml.flat",
+        "source": "C:\\Users\\santo\\.gradle\\daemon\\9.6.0\\com.example.ridervoice.app-main-47:\\drawable\\ic_mic.xml"
+    },
+    {
+        "merged": "C:\\Users\\santo\\.gradle\\daemon\\9.6.0\\com.example.ridervoice.app-debug-45:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\santo\\.gradle\\daemon\\9.6.0\\com.example.ridervoice.app-main-47:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\santo\\.gradle\\daemon\\9.6.0\\com.example.ridervoice.app-debug-45:\\drawable_ic_close.xml.flat",
+        "source": "C:\\Users\\santo\\.gradle\\daemon\\9.6.0\\com.example.ridervoice.app-main-47:\\drawable\\ic_close.xml"
+    },
+    {
+        "merged": "C:\\Users\\santo\\.gradle\\daemon\\9.6.0\\com.example.ridervoice.app-debug-45:\\drawable_ic_battery.xml.flat",
+        "source": "C:\\Users\\santo\\.gradle\\daemon\\9.6.0\\com.example.ridervoice.app-main-47:\\drawable\\ic_battery.xml"
+    },
+    {
+        "merged": "C:\\Users\\santo\\.gradle\\daemon\\9.6.0\\com.example.ridervoice.app-debug-45:\\drawable_ic_sliders.xml.flat",
+        "source": "C:\\Users\\santo\\.gradle\\daemon\\9.6.0\\com.example.ridervoice.app-main-47:\\drawable\\ic_sliders.xml"
+    },
+    {
+        "merged": "com.example.ridervoice.app-debug-45:/drawable_ic_voice_ai.xml.flat",
+        "source": "com.example.ridervoice.app-main-47:/drawable/ic_voice_ai.xml"
+    },
+    {
+        "merged": "C:\\Users\\santo\\.gradle\\daemon\\9.6.0\\com.example.ridervoice.app-debug-45:\\drawable_ic_grid.xml.flat",
+        "source": "C:\\Users\\santo\\.gradle\\daemon\\9.6.0\\com.example.ridervoice.app-main-47:\\drawable\\ic_grid.xml"
+    },
+    {
+        "merged": "C:\\Users\\santo\\.gradle\\daemon\\9.6.0\\com.example.ridervoice.app-debug-45:\\drawable_ic_bell.xml.flat",
+        "source": "C:\\Users\\santo\\.gradle\\daemon\\9.6.0\\com.example.ridervoice.app-main-47:\\drawable\\ic_bell.xml"
+    },
+    {
+        "merged": "C:\\Users\\santo\\.gradle\\daemon\\9.6.0\\com.example.ridervoice.app-debug-45:\\drawable_ic_check.xml.flat",
+        "source": "C:\\Users\\santo\\.gradle\\daemon\\9.6.0\\com.example.ridervoice.app-main-47:\\drawable\\ic_check.xml"
+    },
+    {
+        "merged": "C:\\Users\\santo\\.gradle\\daemon\\9.6.0\\com.example.ridervoice.app-debug-45:\\drawable_ic_volume.xml.flat",
+        "source": "C:\\Users\\santo\\.gradle\\daemon\\9.6.0\\com.example.ridervoice.app-main-47:\\drawable\\ic_volume.xml"
+    },
+    {
+        "merged": "C:\\Users\\santo\\.gradle\\daemon\\9.6.0\\com.example.ridervoice.app-debug-45:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\santo\\.gradle\\daemon\\9.6.0\\com.example.ridervoice.app-main-47:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    }
+]
