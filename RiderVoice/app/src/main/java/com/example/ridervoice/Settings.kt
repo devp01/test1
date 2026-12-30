@@ -16,6 +16,7 @@ object Settings {
     private var _skipOngoing by mutableStateOf(true)
     private var _ignoredChannelsText by mutableStateOf("")
     private var _priorityChannelsText by mutableStateOf("")
+    private var _pairingCode by mutableStateOf("")
 
     val riderLanguage: RiderLanguage get() = _riderLanguage
     val counterpartLanguage: CounterpartLanguage get() = _counterpartLanguage
@@ -39,6 +40,12 @@ object Settings {
     val priorityChannels: Set<String>
         get() = _priorityChannelsText.split(",").map { it.trim() }.filter { it.isNotEmpty() }.toSet()
 
+    /** Unique 6–12 character pairing code shown in NuTolk PWA Settings. */
+    val pairingCode: String get() = _pairingCode
+
+    fun isValidPairingCode(code: String = _pairingCode): Boolean =
+        Regex("^[A-Z0-9]{6,12}$").matches(code.trim().uppercase())
+
     fun init(ctx: Context) {
         prefs = ctx.getSharedPreferences("settings", Context.MODE_PRIVATE)
         _riderLanguage = RiderLanguage.entries.firstOrNull { it.name == prefs.getString("rider", null) } ?: _riderLanguage
@@ -48,6 +55,7 @@ object Settings {
         _skipOngoing = prefs.getBoolean("skipOngoing", true)
         _ignoredChannelsText = prefs.getString("ignoredChannels", "") ?: ""
         _priorityChannelsText = prefs.getString("priorityChannels", "") ?: ""
+        _pairingCode = prefs.getString("pairingCode", "") ?: ""
     }
 
     fun setRiderLanguage(v: RiderLanguage) { _riderLanguage = v; prefs.edit().putString("rider", v.name).apply() }
@@ -57,4 +65,9 @@ object Settings {
     fun setSkipOngoing(v: Boolean) { _skipOngoing = v; prefs.edit().putBoolean("skipOngoing", v).apply() }
     fun setIgnoredChannels(v: String) { _ignoredChannelsText = v; prefs.edit().putString("ignoredChannels", v).apply() }
     fun setPriorityChannels(v: String) { _priorityChannelsText = v; prefs.edit().putString("priorityChannels", v).apply() }
+    fun setPairingCode(v: String) {
+        val clean = v.trim().uppercase()
+        _pairingCode = clean
+        prefs.edit().putString("pairingCode", clean).apply()
+    }
 }
