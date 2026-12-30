@@ -135,6 +135,11 @@ fun SetupScreen() {
     val ctx = LocalContext.current
     var listenerOn by remember { mutableStateOf(false) }
     var tick by remember { mutableIntStateOf(0) }
+    var pairingCode by remember { mutableStateOf(NuTolkConfig.getChannel(ctx)) }
+    var serverUrl by remember { mutableStateOf(NuTolkConfig.getServerUrl(ctx)) }
+    var bridgeStatus by remember { mutableStateOf<String?>(null) }
+    var bridgeError by remember { mutableStateOf(false) }
+
     LifecycleEventEffect(Lifecycle.Event.ON_RESUME) {
         listenerOn = NotificationManagerCompat.getEnabledListenerPackages(ctx).contains(ctx.packageName)
         tick++
@@ -168,6 +173,67 @@ fun SetupScreen() {
             if (!listenerOn) Button(onClick = {
                 ctx.startActivity(Intent(AndroidSettings.ACTION_NOTIFICATION_LISTENER_SETTINGS).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
             }) { IconLabel(R.drawable.ic_bell, "Open notification access") }
+        }
+
+        SectionCard {
+            CardTitle(R.drawable.ic_sliders, "NuTolk PWA Bridge")
+            Text(
+                "Enter the unique 6-character pairing code shown in NuTolk PWA Settings on this tester's phone.",
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+            OutlinedTextField(
+                value = pairingCode,
+                onValueChange = {
+                    pairingCode = it.uppercase().filter { ch -> ch.isLetterOrDigit() }.take(12)
+                    bridgeStatus = null
+                    bridgeError = false
+                },
+                label = { Text("Pairing code (e.g. C44EW2)") },
+                singleLine = true,
+                isError = bridgeError,
+                modifier = Modifier.fillMaxWidth(),
+            )
+            OutlinedTextField(
+                value = serverUrl,
+                onValueChange = {
+                    serverUrl = it.trim()
+                    bridgeStatus = null
+                    bridgeError = false
+                },
+                label = { Text("NuTolk Server URL") },
+                singleLine = true,
+                modifier = Modifier.fillMaxWidth(),
+            )
+            bridgeStatus?.let { msg ->
+                StatusLine(!bridgeError, msg)
+            }
+            Button(
+                onClick = {
+                    val cleanCode = pairingCode.trim().uppercase()
+                    val cleanUrl = serverUrl.trim().trimEnd('/')
+                    if (!NuTolkConfig.isValidChannel(cleanCode)) {
+                        bridgeError = true
+                        bridgeStatus = "Enter the 6–12 character pairing code from NuTolk Settings."
+                    } else if (!cleanUrl.startsWith("https://")) {
+                        bridgeError = true
+                        bridgeStatus = "Server URL must start with https://"
+                    } else {
+                        NuTolkConfig.save(ctx, cleanUrl, cleanCode)
+                        Settings.setPairingCode(cleanCode)
+                        NuTolkReplyService.start(ctx)
+                        bridgeError = false
+                        bridgeStatus = "Saved & bridge started for code $cleanCode"
+                    }
+                },
+                modifier = Modifier.fillMaxWidth(),
+            ) { IconLabel(R.drawable.ic_check, "Save & Connect") }
+            OutlinedButton(
+                onClick = {
+                    ctx.startActivity(Intent(AndroidSettings.ACTION_NOTIFICATION_LISTENER_SETTINGS).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+                },
+                modifier = Modifier.fillMaxWidth(),
+            ) { IconLabel(R.drawable.ic_bell, "Enable Notification Access") }
         }
 
         SectionCard {
